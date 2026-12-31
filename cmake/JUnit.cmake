@@ -13,7 +13,9 @@
 # install these in different places:
 #
 #   - Debian/Ubuntu (junit5):	/usr/share/java
-#   - Fedora (junit5):		/usr/share/java/junit5
+#   - Fedora, openSUSE (junit5): /usr/share/java/junit5
+#				(opentest4j and apiguardian in their own
+#				 directory below /usr/share/java)
 #   - MacPorts (junit):		/opt/local/share/java/junit
 #				(opentest4j and apiguardian in the parent)
 
@@ -24,6 +26,8 @@ set(JUNIT_SEARCH_PATHS
     ${JAVA_LIB_INSTALL_DIR}
     /usr/share/java/junit5
     /usr/share/java/junit
+    /usr/share/java/opentest4j
+    /usr/share/java/apiguardian
     /usr/share/java
     /opt/local/share/java/junit
     /opt/local/share/java
